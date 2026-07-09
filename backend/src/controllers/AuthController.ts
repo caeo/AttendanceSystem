@@ -18,7 +18,10 @@ class AuthController {
   }
 
   async login(req: Request, res: Response) {
+    console.log(req.body);
     const { email, password } = req.body;
+
+    console.log(email, password);
 
     try {
       const result = await AuthService.login(email, password);
